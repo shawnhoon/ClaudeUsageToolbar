@@ -3,6 +3,10 @@
 A native macOS menu bar app for monitoring your Claude Code usage — official plan-limit
 percentages, live token consumption, and API-equivalent cost estimates, all in one dropdown.
 
+<p align="center">
+  <img src="docs/screenshot.png" width="320" alt="Claude Usage Toolbar dropdown showing plan limits, live activity, cost breakdown, and 7-day history">
+</p>
+
 ## Features
 
 - **Official plan limits** — the same session (5h), weekly, and per-model percentages that
